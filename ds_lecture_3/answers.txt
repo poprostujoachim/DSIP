@@ -1,0 +1,10 @@
+4.
+	1)Intel Core i5-14400F, 10 cores, core speed: 2,50 GHz
+	2)Fury DIMM DDR5, 6000MHz, 32GB
+	3)NVIDIA GeForce RTX 4060, 8192MB GDDR6
+	4)American Megatrends International, LLC. F7, 13.10.2023
+5.BIOS Boot Order:
+	#1 Windows Boot Manager (Samsung SSD PRO 1TB)
+	#2 UEFI: PXE IPv4 Realtek PCIe GBE Family Controller
+	Yes, when a bootable USB is connected, it appears in the boot options list.
+6. I have 3840 x 2160 Screen resolution. When I changed screen orientation to Portrait mode my display turned 90 degrees and half of it was black. It would be great for reading long documents or browsing websites. When I lowered the resolution to 800 x 600 the display looks more pixelated and less sharp. Icons appeared larger.

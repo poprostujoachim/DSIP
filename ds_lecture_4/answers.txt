@@ -1,0 +1,10 @@
+5.
+	1) 174 Active Drivers
+	2) Intel Wi-Fi 6E AX211 160MHz, 
+		C:\Windows\System32\DriverStore\FileRepository\netvwifibus.inf_amd64_ab4e111fe8221178\netvwifibus.inf
+		C:\Windows\System32\DriverStore\FileRepository\netvwifibus.inf_amd64_ab4e111fe8221178\vwifibus.sys
+		C:\WINDOWS\system32\drivers\WifiCx.sys
+		C:\Windows\System32\DriverStore\FileRepository\netwtw08.inf_amd64_d1fb214bf327c0a9
+
+6.1. 3634,3 MB; 0,5% of CPU
+6.2. "C:\Users\jwicz\AppData\Local\Programs\Opera GX\opera.exe"

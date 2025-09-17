@@ -1,0 +1,18 @@
+68 65 6C 6C 6F 77 6F 72 6C 64 21
+
+00001840
+
+1bit: 66 00
+24bit: 42 03
+
+6.3.
+When I changed hello_world.txt to hello_world.exe Windows couldn't open it. Hex reader showed the same bytes.
+
+When I tried overwrite hello_world.txt I had to save this as new file.
+
+7.
+	1)one disk SSD
+	2)It's capacity is 256GB and write speed is 2190 MB/s
+	3)2 Partitions:
+		1.System - 245.11GB
+		2.Data - 11.26GB
